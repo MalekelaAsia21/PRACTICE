@@ -1,16 +1,21 @@
+
 let count = 0;
+
+function updateDisplay() {
+    document.getElementById("counter").textContent = count;
+}
 
 function increase() {
     count++;
-    console.log(count);
+    updateDisplay();
 }
 
 function decrease() {
     count--;
-    console.log(count);
+    updateDisplay();
 }
 
 function resetCounter() {
     count = 0;
-    console.log(count);
+    updateDisplay();
 }
